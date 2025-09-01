@@ -1,0 +1,11 @@
+{
+  "extends": ["plugin:cypress/recommended"],
+  "env": {
+    "cypress/globals": true
+  },
+  "rules": {
+    "semi": "off",
+    "quotes": "off",
+    "indent": "off"
+  }
+}

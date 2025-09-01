@@ -1,0 +1,25 @@
+{
+  "name": "cinema-test-project",
+  "version": "1.0.0",
+  "description": "Cypress end-to-end testing project",
+  "scripts": {
+    "open": "cypress open",
+    "lint": "eslint .",
+    "test": "cypress run",
+    "dashboard": "npx cypress run --record --key e33bbd1b-6d50-4f10-b97c-5fd8adbccdec"
+  },
+  "author": "Andrey Mikhel",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.0.0",
+    "uuid": "^8.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^7.10.0",
+    "eslint-config-prettier": "^6.15.0",
+    "eslint-plugin-cypress": "^2.15.2",
+    "eslint-plugin-import": "^2.22.1",
+    "eslint-plugin-jsx-a11y": "^6.3.1",
+    "prettier": "^2.1.2"
+  }
+}
